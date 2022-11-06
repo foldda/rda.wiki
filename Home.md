@@ -6,4 +6,9 @@
 Recursive Delimited Array, or RDA, is a text-encoding format for a string-based data container. RDA is for easily "serializing" any structured data, for storing or transporting the data cross-language and cross-platform.
 
 ## A Problem With XML/JSON
-Schema is used by XM and JSON to specify the data types and the data structure of the content in a container, this makes data-exchange using XML and JSON containers application-dependent, because it's restricted to the applications with the specified data types and structure. If an application changes its data format and requires changing the schema, all other applications that it exchanges data with need to change their container-parsing logic to remain compatible. This can be especially difficult if the other applications are developed and maintained by different parties.
+
+Because XML and JSON are using application-dependent schemas to specify the data types and the data structure of their content, only data with the specified types and structure for the targeted applications will fit into an XML or JSON container. If an application changes its data format and requires changing the schema, all other connected applications will need to change their container-parsing logic to remain compatible, and this can be especially difficult if the other applications are developed and maintained by different parties.
+
+## A Schema-less Data Container
+
+RDA is a text-encoded data container format similar to XML and JSON, but specifically designed to avoid being application-dependent: 
