@@ -1,29 +1,21 @@
 # Recursive Delimited Array
-## [Overview](Overview)
-* [A Problem With XML/JSON][overview-the-problem]
-* [Universal Data Transport][overview-udt]
-* [Features of RDA][overview-rda]
-* [An Object-Serialization Example][overview-os-example]
+## [Overview](1.-Overview)
+* [A problem with XML/JSON](1.-Overview#the-problem)
+* [Unifying application data-exchange](1.-Overview#udt)
+* [A schema-less data container](1.-Overview#rda-container)
+* [An object-serialization example](1.-Overview#serial-example)
 
-## [Using The API][api-docs]
+## [Using the API](2.-Using-the-API)
+* [API Design](2.-Using-the-API#data-model)
+* [Class Rda](2.-Using-the-API#rda)
+* [Interface IRdaSierializable](2.-Using-the-API#i-rda)
+* [An object-serialization example](2.-Using-the-API#api-example)
 
-## [Writing A Parser/Encoder][parser-encoder]
-* [The Encoding Rules][encoding-rule]
-* A Schema-less Data Container
+## [Writing a parser](3.-Writing-a-parser)
+* [The encoding rules](3.-Writing-a-parser#encoding-rule)
+* [The Rda class' design](3.-Writing-a-parser#rda-class-design)
 
-## [FAQ](https://github.com/foldda/rda/wiki/FAQ)
-* [How to add a collection of objects into an RDA](FAQ#use-collection)
-* [How to transport NULL object via RDA](FAQ#transport-null-object)
-
-[overview]: https://github.com/foldda/rda/wiki/Overview
-[overview-the-problem]: https://github.com/foldda/rda/wiki/Overview#the-problem
-[overview-udt]: https://github.com/foldda/rda/wiki/Overview#udt
-[overview-rda]: https://github.com/foldda/rda/wiki/Overview#rda
-[overview-os-example]: https://github.com/foldda/rda/wiki/Overview#os-example
-
-[api-docs]: https://github.com/foldda/rda/wiki/Api-documentation
-
-
-[parser-encoder]: https://github.com/foldda/rda/wiki/Parser-encoder-development
-[encoding-rule]: https://github.com/foldda/rda/wiki/Encoding-rules
+## [FAQ](4.-FAQ)
+* [How to add a collection of objects into an RDA](4.-FAQ#use-collection)
+* [How to transport NULL object via RDA](4.-FAQ#transport-null-object)
 
