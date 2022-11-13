@@ -16,7 +16,7 @@ Recursive Delimited Array (RDA) is an encoding format for storing and transporti
 
 ## [3. Writing a parser](3.-Writing-a-parser)
 * [RDA encoding rule](3.-Writing-a-parser#encoding-rule)
-* [Design thoughts](3.-Writing-a-parser#rda-class-design)
+* [Some design thoughts](3.-Writing-a-parser#rda-class-design)
 
 ## [4. FAQ](4.-FAQ)
 * [How to add elements collection into an RDA?](4.-FAQ#use-collection)
