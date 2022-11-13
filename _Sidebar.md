@@ -3,7 +3,7 @@
 Recursive Delimited Array (RDA) is a text-encoding format for serializing structured data.
 
 ## [1. Introduction](1.-Introduction)
-* [A problem with XML/JSON](1.-Introduction#a-problem-with-xml/json)
+* [A problem with XML/JSON](1.-Introduction#a-problem-with-xmljson)
 * [Universal data transport](1.-Introduction#universal-data-transport)
 * [A schema-less data container](1.-Introduction#a-schema-less-data-container)
 * [Storage structure and supported data type](1.-Introduction#storage-structure-and-supported-data-type)
