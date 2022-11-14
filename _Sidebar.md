@@ -4,14 +4,14 @@ Recursive Delimited Array (RDA) is an encoding format for storing and transporti
 
 ## [1. Introduction](1.-Introduction)
 * [A problem with XML/JSON](1.-Introduction#a-problem-with-xmljson)
-* [RDA: a schema-less container](1.-Introduction#rda-a-schema-less-container)
+* [RDA: a non-restrictive data container](1.-Introduction#rda-a-schema-less-container)
 * [Universal data transport](1.-Introduction#universal-data-transport)
 * [About this project](1.-Introduction#about-this-project)
 
 ## [2. Using the API](2.-Using-the-API)
 * [API Overview](2.-Using-the-API#data-model)
-* [Using RDA "container" (class Rda)](2.-Using-the-API#rda)
-* [Achieving universal object-serialization (interface IRda)](2.-Using-the-API#i-rda)
+* [Using the RDA "container" (class Rda)](2.-Using-the-API#rda)
+* [Implementing universal object-serialization (interface IRda)](2.-Using-the-API#i-rda)
 * [An example](2.-Using-the-API#api-example)
 
 ## [3. Writing a parser](3.-Writing-a-parser)
