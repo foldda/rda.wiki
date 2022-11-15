@@ -3,10 +3,10 @@
 Recursive Delimited Array (RDA) is a schema-less data container format for building simple and flexible cross-application, cross-platform data pipelines.
 
 ## [1. Introduction](1.-Introduction)
-* [The problem (building and maintaining data pipelines)](1.-Introduction#a-problem-with-xmljson)
-* [The idea (an universal data-exchange system)](1.-Introduction#rda-a-schema-less-container)
-* [The key (a one-size-fits-all data container)](1.-Introduction#universal-data-transport)
-* [The offer (about this project)](1.-Introduction#about-this-project)
+* [**The problem**: the complexity in maintaining data pipelines](1.-Introduction#a-problem-with-xmljson)
+* [**The idea**: a universal data-exchange system](1.-Introduction#rda-a-schema-less-container)
+* [**The key element**: a one-size-fits-all data container](1.-Introduction#universal-data-transport)
+* [**The offer**: about this project](1.-Introduction#about-this-project)
 
 ## [2. Using the API](2.-Using-the-API)
 * [API Overview](2.-Using-the-API#data-model)
