@@ -14,12 +14,15 @@ _Recursive Delimited Array (RDA) is a schema-less, one-size-fits-all data contai
 * [Interface IUdt: UDT data composition](2.-Using-the-API#interface-iudt-udt-data-composition)
 * [An UDT example](2.-Using-the-API#an-udt-example)
 
+
 ## [3. More about RDA](3.-More-about-RDA)
-* [The RDA encoding rule](3.-More-about-RDA)
-* [Developing an RDA parser/encoder](3.-More-about-RDA)
-* [Formatting and tooling](3.-More-about-RDA)
+* [The RDA encoding rule](3.-More-about-RDA#the-rda-encoding-rule)
+* [Developing an RDA parser/encoder](3.-More-about-RDA#developing-an-rda-parserencoder)
+* [Formatting and tooling](3.-More-about-RDA#formatting-and-tooling)
+
 
 ## [4. FAQ](4.-FAQ)
-* [How to add elements collection into an RDA?](4.-FAQ#use-collection)
-* [How to transport NULL object via RDA?](4.-FAQ#transport-null-object)
-* [How to replace the "roles" of a schema?](4.-FAQ#no-schema-less-validation)
+* [How to add elements collection into an RDA?](4.-FAQ#how-to-add-elements-collection-into-an-rda)
+* [How to transport NULL object via RDA?](4.-FAQ#how-to-transport-null-object-via-rda)
+* [How to replace the "roles" of a schema?](4.-FAQ#how-to-replace-the-roles-of-a-schema)
+
