@@ -1,1 +1,0 @@
-### <a name="use-collection"></a>How to use collection with RDA?
