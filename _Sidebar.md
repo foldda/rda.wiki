@@ -9,9 +9,9 @@ _Recursive Delimited Array (RDA) is a schema-less, one-size-fits-all data contai
 * [About this project](1.-Overview#about-this-project)
 
 ## [2. Using the API](2.-Using-the-API)
-* [API overview](2.-Using-the-API#api-overview)
+* [API design](2.-Using-the-API#api-design)
 * [Class Rda: a serializable data container](2.-Using-the-API#class-rda-a-serializable-data-container)
-* [Interface IRda: handling the data exchange](2.-Using-the-API#interface-irda-handling-the-data-exchange)
+* [Interface IRda: data packing and unpacking](2.-Using-the-API#interface-irda-data-packing-and-unpacking)
 * [An UDT example](2.-Using-the-API#an-udt-example)
 
 
