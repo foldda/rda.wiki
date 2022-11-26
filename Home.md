@@ -1,17 +1,16 @@
 > Recursive Delimited Array (RDA) is a schema-less, one-size-fits-all data container format for cross-application, cross-platform data exchange.
 
-## [1. Introduction](1.-Introduction)
-* [A problem with XML/JSON](1.-Introduction#a-problem-with-xmljson)
-* [RDA: a one-size-fits-all data container](1.-Introduction#rda-a-schema-less-container)
-* [Universal data transport (UDT)](1.-Introduction#universal-data-transport-udt)
-* [About this project](1.-Introduction#about-this-project)
+## [1. Overview](1.-Overview)
+* [A problem with XML/JSON](1.-Overview#a-problem-with-xmljson)
+* [RDA: a schema-less data container](1.-Overview#rda-a-schema-less-data-container)
+* [Universal data transport (UDT)](1.-Overview#universal-data-transport-udt)
+* [About this project](1.-Overview#about-this-project)
 
 ## [2. Using the API](2.-Using-the-API)
-* [API overview](2.-Using-the-API#api-overview)
+* [API design](2.-Using-the-API#api-design)
 * [Class Rda: a serializable data container](2.-Using-the-API#class-rda-a-serializable-data-container)
-* [Interface IRda: handling the data exchange](2.-Using-the-API#interface-irda-handling-the-data-exchange)
+* [Interface IRda: data packing and unpacking](2.-Using-the-API#interface-irda-data-packing-and-unpacking)
 * [An UDT example](2.-Using-the-API#an-udt-example)
-
 
 ## [3. More about RDA](3.-More-about-RDA)
 * [The RDA encoding rule](3.-More-about-RDA#the-rda-encoding-rule)
