@@ -10,7 +10,7 @@
 * [API design](2.-Using-the-API#api-design)
 * [Class Rda: a serializable data container](2.-Using-the-API#class-rda-a-serializable-data-container)
 * [Interface IRda: data packing and unpacking](2.-Using-the-API#interface-irda-data-packing-and-unpacking)
-* [An UDT example](2.-Using-the-API#an-udt-example)
+* [A data object serialization example](2.-Using-the-API#a-data-object-serialization-example)
 
 ## [3. More about RDA](3.-More-about-RDA)
 * [The RDA encoding rule](3.-More-about-RDA#the-rda-encoding-rule)
