@@ -8,7 +8,7 @@ _Recursive Delimited Array (RDA) is a schema-less, one-size-fits-all data contai
 * [UDT: a generic data delivery service](1.-Overview#udt-a-generic-data-delivery-service)
 * [About this project](1.-Overview#about-this-project)
 
-## [2. Charian-An RDA Encoding API](2.-Charian-&ndash-An-RDA-Encoding-API)
+## [2. Charian - An RDA Encoding API](2.-Charian---An-RDA-Encoding-API)
 * [API design concepts](2.-Using-the-API#api-design-concepts)
 * [Class Rda: a serializable data container](2.-Using-the-API#class-rda-a-serializable-data-container)
 * [Interface IRda: data packing and unpacking](2.-Using-the-API#interface-irda-data-packing-and-unpacking)
