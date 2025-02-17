@@ -4,6 +4,7 @@
 * [A problem with XML/JSON](1.-Overview#a-problem-with-xmljson)
 * [RDA: a schema-less data container](1.-Overview#rda-a-schema-less-data-container)
 * [UDT: a generic data delivery service](1.-Overview#udt-a-generic-data-delivery-service)
+* [The RDA encoding rule](1.-Overview#the-rda-encoding-rule)
 * [About this project](1.-Overview#about-this-project)
 
 ## [2. Charian - An RDA Encoding API](2.-Charian---An-RDA-Encoding-API)
@@ -13,7 +14,6 @@
 * [A data object serialization example](2.-Using-the-API#a-data-object-serialization-example)
 
 ## [3. More about RDA](3.-More-about-RDA)
-* [The RDA encoding rule](3.-More-about-RDA#the-rda-encoding-rule)
 * [Developing an RDA parser/encoder](3.-More-about-RDA#developing-an-rda-parserencoder)
 * [Formatting and tooling](3.-More-about-RDA#formatting-and-tooling)
 
